@@ -1,0 +1,6 @@
+unit,total,with_executables,share
+distinct contents (representatives),1877981,225096,0.1199
+distinct contents — strict def.,1877981,65959,0.0351
+distinct contents w/ any bundled file,682224,225096,0.3299
+occurrences (copy-weighted),3797117,473944,0.1248
+repositories (>=1 exec-bundling skill),282200,87188,0.309

@@ -1,5 +1,5 @@
 purpose,distinct contents,occurrences (weighted by copies)
-Unclassified,0.216,0.187
+Unclassified,0.215,0.186
 Software engineering,0.121,0.118
 Agents and developer tooling,0.078,0.078
 Productivity and project management,0.068,0.066
@@ -15,19 +15,19 @@ Data engineering and databases,0.018,0.021
 Cloud and infrastructure,0.018,0.028
 Analytics and business intelligence,0.017,0.018
 Marketing and customer experience,0.015,0.018
-Business strategy and advisory,0.014,0.012
 Agent memory and session context,0.014,0.012
 "Science, engineering and simulation",0.014,0.013
+Business strategy and advisory,0.013,0.012
 Legal and professional services (German),0.013,0.006
-Auto-generated science and engineering topics,0.013,0.011
 Integrations and SaaS automation,0.012,0.02
+Auto-generated science and engineering topics,0.012,0.011
+Mobile and desktop app development,0.01,0.009
 Finance and operations,0.009,0.009
 Planning and implementation plans,0.009,0.008
-Mobile and desktop app development,0.008,0.008
 UI/UX and product design,0.008,0.01
 API and HTTP integration,0.007,0.006
 Software architecture and design decisions,0.007,0.006
 Programming patterns and language guides,0.007,0.009
-Command-line tools,0.006,0.005
 Web research and automation,0.006,0.006
 Search and retrieval,0.005,0.005
+Command-line tools,0.005,0.005

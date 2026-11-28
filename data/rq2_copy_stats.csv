@@ -1,0 +1,3 @@
+has_exec,n_skills,mean_copies,median_repos,p90_repos,max_repos,pct_reused(>=2 repos),pct_widely(>=10 repos)
+no executables,1652885.0,2.010528863169549,1.0,2.0,951.0,0.16388012475157074,0.013035994639675476
+bundles executables,225096.0,2.1055194228240395,1.0,2.0,781.0,0.15643547641895014,0.01948501972491737
