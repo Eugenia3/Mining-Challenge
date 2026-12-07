@@ -147,7 +147,7 @@ Template + demonstration & 3.3\% & 2.9\% \\
 \end{tabular}
 \end{table}
 
-\textbf{Purposes.} Table~\ref{tab:families} shows the distribution of purpose families. Software development is the largest family, with 27\% of distinct contents and 28\% of occurrences, followed by business and management (13\% and 12\%) and agents and automation (11\% and 12\%). Data, AI and research (11\%), documentation, content and design (8\%) and infrastructure and security (8\%) complete the picture. Weighting by copies changes little: infrastructure and security rises from 8\% to 10\%, and unclassified skills fall from 22\% to 19\%, which suggests that unusual skills are copied less. The 22\% of distinct contents that remain unclassified limits the coverage of the taxonomy (Section~\ref{sec:threats}).
+\textbf{Purposes.} Table~\ref{tab:families} shows the distribution of purpose families. Software development is the largest family, with 27\% of distinct contents and 28\% of occurrences, followed by business and management (13\% and 12\%) and agents and automation (12\% and 12\%). Data, AI and research (11\%), documentation, content and design (8\%) and infrastructure and security (8\%) complete the picture. Weighting by copies changes little: infrastructure and security rises from 8\% to 10\%, and unclassified skills fall from 22\% to 19\%, which suggests that unusual skills are copied less. The 22\% of distinct contents that remain unclassified limits the coverage of the taxonomy (Section~\ref{sec:threats}).
 
 \begin{table}[t]
 \caption{Purpose Families (Share of Skills)}
@@ -160,7 +160,7 @@ Template + demonstration & 3.3\% & 2.9\% \\
 \midrule
 Software development & 27\% & 28\% \\
 Business and management & 13\% & 12\% \\
-Agents and automation & 11\% & 12\% \\
+Agents and automation & 12\% & 12\% \\
 Data, AI and research & 11\% & 11\% \\
 Documentation, content and design & 8\% & 9\% \\
 Infrastructure and security & 8\% & 10\% \\
@@ -179,7 +179,7 @@ The share of software development is about half of what Ling et al.\ report for 
 \label{fig:context}
 \end{figure*}
 
-The $\chi^2$ test rejects the independence of context and purpose ($n = 1{,}472{,}596$ classified skills; $p < 0.001$), but with such a sample this is expected. The effect size is small: Cram\'er's $V$ is 0.081 for the six families and 0.109 for the 31 categories. Context therefore explains little of what a skill does. Catalogs gather a broader range of purposes, while skills projects actually use lean toward software development.
+The $\chi^2$ test rejects the independence of context and purpose ($n = 1{,}473{,}845$ classified skills; $p < 0.001$), but with such a sample this is expected. The effect size is small: Cram\'er's $V$ is 0.081 for the six families and 0.108 for the 31 categories. Context therefore explains little of what a skill does. Catalogs gather a broader range of purposes, while skills projects actually use lean toward software development.
 
 \findingbox{Answer to RQ1:}{Most skills appear in catalogs (82.0\% of occurrences); only 14.7\% are in operational projects. Software development is the main purpose (27\% of distinct contents), but purposes are varied, and context is only weakly associated with purpose (Cram\'er's $V \le 0.11$): catalogs are more diverse, and operational skills focus more on software development.}
 
@@ -203,7 +203,7 @@ Repositories with $\ge 1$ such skill & 30.9\% & -- \\
 \end{tabular}
 \end{table}
 
-\textbf{File types.} Fig.~\ref{fig:exec} (left) breaks executables down by kind. Interpreted scripts are found in about 9.8\% of distinct skills, shell scripts in 3.3\%, shebang-only files in 0.2\%, and binaries almost never. Counting files rather than skills, Python dominates (618,986 files), followed by TypeScript (234,441), shell (141,078), JavaScript (138,419 plus 60,064 \texttt{.mjs} and 9,929 \texttt{.cjs} files), PowerShell (14,655) and PHP (13,230). Binaries are thus not the concern; the risk lies in source scripts that the agent can run directly.
+\textbf{File types.} Fig.~\ref{fig:exec} (left) breaks executables down by kind. Interpreted scripts are found in about 9.8\% of distinct skills, shell scripts in 3.3\%, shebang-only files in 0.2\%, and binaries almost never. Counting files rather than skills, Python dominates (619,273 files), followed by TypeScript (234,527), shell (141,203), JavaScript (138,471 plus 60,114 \texttt{.mjs} and 9,932 \texttt{.cjs} files), PowerShell (14,657) and PHP (13,230). Binaries are thus not the concern; the risk lies in source scripts that the agent can run directly.
 
 \begin{figure*}[t]
 \centering
